@@ -8,7 +8,10 @@ The playfield is where the game happens, so it is the main factor in determining
 The holes will use servos to block certain holes depending on how the user played. Factors include paths taken, which bumpers were hit, and score.
 
 ## Bumpers
-The bumpers will detect when 
+The bumpers will detect when the ball hits it. This can be done with touch sensors that use piezoelectrics, it should be noted that the ball may hit the sensor with a lot of force.
+
 ## Plunger Exit Servo
-## Paths
-## IR Sensors
+This is at the end of the plunger launching chamber, and will be a servo that controls a "backboard." It give the player a chance to aim for specific targets on launch.
+
+## Paths and IR sensors
+The paths taken will be used to affect the game state. They will be built from cardboard and will not be elevated from the playfield. There will also be some obstacles on the sides since the ball does not really bounce off of the cardboard walls. IR sensors will be used to determine which paths have been taken.
