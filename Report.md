@@ -27,8 +27,8 @@ There is a path consisting of two cardboard obstacles, of which the left one con
 
 The two sensors near the holes detect when the user successfully hit the ball into the hole. The sensor at the top awards 1 point when triggered, but since the one at the bottom is more blocked by the obstacles, it awards 2 points.
 
-# Difference from Proposal
-The proposal mentions the addition of a servo to block the holes, additional holes, and a servo near the plunger to make the plunger more interesting. These would be good additions to the game, but the logistics were difficult. Communication using I2C and getting the IR sensors to read consistently took a lot longer than anticipated. As a result, I ran out of time to add these other ideas# .
+# Difference from Proposal and Challenges Encountered
+The proposal mentions the addition of a servo to block the holes, additional holes, and a servo near the plunger to make the plunger more interesting. These would be good additions to the game, but the logistics were difficult. Communication using I2C and getting the IR sensors to read consistently took a lot longer than anticipated. As a result, I ran out of time to add these other ideas. The main issue is that the IR sensors are being used to read a ball, which is a shape that reflects the IR waves very well. This means it is a lot easier to detect the surrounding cardboard, yielding a lot of false positives when sensitivity is increased or a lot of false negatives if decreased. In order to fix this, the back of the box was cut so that the sensors on the bottom would be able to have increased sensitivity. The sensor in the path was positioned so it would not hit the right path's cardboard. The game over sensor used a small cardboard path to force the ball towards the sensor, and the bottom half was cut so that it could still guide the ball without reflecting the IR wave. These unique solutions made the IR sensors a viable detection method for our design.
 
 # References
 * [Implementing I2C Protocol for Arduino](https://docs.arduino.cc/learn/communication/wire/)
