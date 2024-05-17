@@ -26,7 +26,7 @@ There is a path consisting of two cardboard obstacles, of which the left one con
 The two sensors near the holes detect when the user successfully hit the ball into the hole. The sensor at the top awards 1 point when triggered, but since the one at the bottom is more blocked by the obstacles, it awards 2 points.
 
 # Difference from Proposal
-The proposal mentions the addition of a servo to block the holes, additional holes, and a servo near the plunger to make the plunger more interesting. These would be good additions to the game, but the logistics were difficult. Communication using I2C and getting the IR sensors to read consistently took a lot of effort. As a result, I ran out of time to add these other ideas.
+The proposal mentions the addition of a servo to block the holes, additional holes, and a servo near the plunger to make the plunger more interesting. These would be good additions to the game, but the logistics were difficult. Communication using I2C and getting the IR sensors to read consistently took a lot longer than anticipated. As a result, I ran out of time to add these other ideas# .
 
 # References
 * [Implementing I2C Protocol for Arduino](https://docs.arduino.cc/learn/communication/wire/)
