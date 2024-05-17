@@ -1,5 +1,11 @@
 # Demo
-https://www.youtube.com/watch?v=9-XhSWF7SJQ
+Playfield video demo:
+
+[![Full Pinball Demo](https://github.com/Epsilon391/ECE484_Individual_Project_Playfield/assets/85028735/7ef4a975-bd19-4aa8-b5b7-3a477fa60cdb)](https://www.youtube.com/watch?v=9-XhSWF7SJQ)
+
+Full video demo of our pinball project: 
+
+[![Full Pinball Demo](https://img.youtube.com/vi/GZzr6mekYbU/0.jpg)](https://youtube.com/watch/?v=GZzr6mekYbU)
 
 # Overview
 This project is part of a group effort to improve a cardboard pinball machine. This portion focuses on making the playfield more interesting by adding a path and sensors. An Arduino will be used to read the sensors, and it will use I2C to communicate the resulting score and which sensors were triggered. The player is given 3 lives, and they have to score as many points as possible.
@@ -19,5 +25,8 @@ There is a path consisting of two cardboard obstacles, of which the left one con
 
 The two sensors near the holes detect when the user successfully hit the ball into the hole. The sensor at the top awards 1 point when triggered, but since the one at the bottom is more blocked by the obstacles, it awards 2 points.
 
-# Difficulties
-The proposal mentions the addition of a servo to block the holes, additional holes, and a servo near the plunger to make the plunger more interesting.
+# Difference from Proposal
+The proposal mentions the addition of a servo to block the holes, additional holes, and a servo near the plunger to make the plunger more interesting. These would be good additions to the game, but the logistics were difficult. Communication using I2C and getting the IR sensors to read consistently took a lot of effort. As a result, I ran out of time to add these other ideas.
+
+# References
+* [Implementing I2C Protocol for Arduino](https://docs.arduino.cc/learn/communication/wire/)
