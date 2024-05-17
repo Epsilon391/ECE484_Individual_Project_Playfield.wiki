@@ -1,7 +1,7 @@
 # Demo
 Playfield video demo:
 
-[![Full Pinball Demo](https://github.com/Epsilon391/ECE484_Individual_Project_Playfield/assets/85028735/7ef4a975-bd19-4aa8-b5b7-3a477fa60cdb)](https://www.youtube.com/watch?v=9-XhSWF7SJQ)
+[![Playfield Pinball Demo](https://github.com/Epsilon391/ECE484_Individual_Project_Playfield/assets/85028735/18e1ed43-aa07-4df1-a125-10f774838ada)](https://www.youtube.com/watch?v=9-XhSWF7SJQ)
 
 Full video demo of our pinball project: 
 
