@@ -7,6 +7,8 @@ Full video demo of our pinball project:
 
 [![Full Pinball Demo](https://img.youtube.com/vi/GZzr6mekYbU/0.jpg)](https://youtube.com/watch/?v=GZzr6mekYbU)
 
+[Full GitHub Repo](https://github.com/agrosjean0/ECE484_Individual_Project_Pinball_Display/wiki)
+
 # Overview
 This project is part of a group effort to improve a cardboard pinball machine. This portion focuses on making the playfield more interesting by adding a path and sensors. An Arduino will be used to read the sensors, and it will use I2C to communicate the resulting score and which sensors were triggered. The player is given 3 lives, and they have to score as many points as possible.
 
